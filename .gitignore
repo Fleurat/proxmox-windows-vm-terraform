@@ -1,0 +1,23 @@
+# Terraform working files and state (state holds VM details; never commit it)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+.terraform.tfstate.lock.info
+
+# Local overrides and secrets
+*.secret.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Optional local password files (see secrets.auto.tfvars.example)
+secrets.auto.tfvars
